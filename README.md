@@ -6,3 +6,6 @@ Mon espace d'apprentissage du développement frontend.
 - HTML
 - CSS
 - JavaScript
+## Mon parcours
+
+- Je commence mon apprentissage de Git et GitHub.
